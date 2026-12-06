@@ -1,34 +1,44 @@
 {
-  "schema_version": "6.0.0-radar-bridge",
-  "updated_utc": "2026-12-05T11:00:56Z",
+  "schema_version": "6.0.1-repetition-guard",
+  "updated_utc": "2026-12-06T11:00:59Z",
   "channel": "Inside & Beyond",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 57,
-  "avg_views": 219.0,
+  "latest_views": 20,
+  "avg_views": 299.0,
   "winner_hooks": [],
-  "avoid_lessons": [],
+  "avoid_lessons": [
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+  ],
   "radar_opportunity": {
     "niche_label": "Space, Physics & Science Mysteries",
-    "recommended_angle": "Scientists Said This Wave Was Impossible",
+    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safe). Scientists Said This Wave Was Impossible",
     "top_outliers": [
       {
         "title": "Scientists Said This Wave Was Impossible",
-        "views": 12712681,
-        "views_per_hour": 53640.0,
-        "outlier_multiplier": 28.41,
+        "views": 12960252,
+        "views_per_hour": 49656.1,
+        "outlier_multiplier": 103.98,
         "source_handle": "@Veritasium"
       },
       {
-        "title": "Dying Is Complicated",
-        "views": 7017229,
-        "views_per_hour": 11773.9,
-        "outlier_multiplier": 15.68,
-        "source_handle": "@Kurzgesagt"
+        "title": "Cutting a Watermelon in Half Until the Planck Length 🍉 #shorts",
+        "views": 6994081,
+        "views_per_hour": 63872.9,
+        "outlier_multiplier": 56.12,
+        "source_handle": "UCd9VqpZLaFAtW-7TT5QwKMg"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
+  },
+  "repetition_guard": {
+    "status": "CRITICAL",
+    "banned_titles": [
+      "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
+      "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+    ],
+    "avoid_patterns": []
   },
   "phase2_rules": [
     "Open with 0-2.5s Four-S curiosity hook",
