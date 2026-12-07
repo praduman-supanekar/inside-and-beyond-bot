@@ -10,6 +10,13 @@ from src.utils import get_logger
 
 logger = get_logger("science_script")
 
+import re
+
+_BANNED_YESNO_RE = re.compile(r"(?:comment\s+)?(?:yes\s*(?:or|/|,)\s*no(?:\s+and\s+subscribe)?[?!.]*)", re.IGNORECASE)
+def _strip_yesno(text: str) -> str:
+    s = _BANNED_YESNO_RE.sub("", str(text or "")).strip()
+    return re.sub(r"\s{2,}", " ", s).strip(" ,")
+
 SCIENCE_PILLARS: dict[str, str] = {
     "human_body_3d": "Mind-blowing 3D human anatomy 'What happens if...' breakdown (e.g., holding breath, 48h no sleep, 5 energy drinks, eye twitching, cracking knuckles).",
     "deep_space_3d": "Extreme cosmic 'What happens if...' scenario (e.g., falling into Jupiter, touching Saturn's rings, glass-rain planet, stepping outside a spacesuit for 2 seconds).",
@@ -26,7 +33,7 @@ MANDATORY 6-SCENE STRUCTURE (105-125 spoken words total, ~40-46 seconds):
 - Scene 2 & Scene 3 (BODY BLOCK 1 — Dopamine Hit #1): Reveal the first surprising physical/scientific chain reaction with exact numbers.
 - Scene 4 (20-25s REHOOK — Attention Reset): Start with 1 clean contrast/curiosity pivot (e.g., "That sounds rough, but what happens to your brain next is even wilder...") to reset attention.
 - Scene 5 & Scene 6 (BODY BLOCK 2 — Dopamine Hit #2): Deliver the second non-obvious scientific payoff so viewers feel compelled to subscribe.
-- "final_mindblow" (DIRECT 1-LINE CTA — NO slow closing summary): Ask ONE ultra-short, effortless topic question (YES/NO or 1-word answer) + natural subscribe trigger.
+- "final_mindblow" (DIRECT 1-LINE CTA — NO slow closing summary): Ask ONE sharp, curiosity-driven topic question (STRICTLY NEVER say "yes or no" or "comment yes or no") + natural subscribe line.
 
 CAPTIONS THAT CONVERT RULE:
 - "description": Do NOT just repeat the video. Add 1 bonus fascinating scientific fact not mentioned in the audio + natural question + 5 hashtags.
@@ -43,7 +50,7 @@ Output STRICT JSON with these exact keys:
       "image_prompt": "Glowing 3D stylized scientific visualization matching this exact beat (strictly NO text, NO labels, NO gore)"
     }
   ],
-  "final_mindblow": "Short YES/NO or 1-word topic question + natural subscribe CTA (14-20 words)",
+  "final_mindblow": "Sharp topic-specific curiosity question + natural subscribe line, NO yes-or-no (14-20 words)",
   "description": "Bonus science fact + engaging question + 5 relevant hashtags",
   "pinned_comment": "Short engaging 1-line comment with 1 emoji to spark replies",
   "tags": ["science", "what if", "3d animation", "space", "human body", "deep ocean", "shorts"],
