@@ -1,12 +1,12 @@
 {
   "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-06T11:00:59Z",
+  "updated_utc": "2026-12-07T11:01:14Z",
   "channel": "Inside & Beyond",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 20,
-  "avg_views": 299.0,
+  "latest_views": 8,
+  "avg_views": 309.0,
   "winner_hooks": [],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
@@ -17,17 +17,17 @@
     "top_outliers": [
       {
         "title": "Scientists Said This Wave Was Impossible",
-        "views": 12960252,
-        "views_per_hour": 49656.1,
-        "outlier_multiplier": 103.98,
+        "views": 13160027,
+        "views_per_hour": 46175.5,
+        "outlier_multiplier": 32.36,
         "source_handle": "@Veritasium"
       },
       {
-        "title": "Cutting a Watermelon in Half Until the Planck Length 🍉 #shorts",
-        "views": 6994081,
-        "views_per_hour": 63872.9,
-        "outlier_multiplier": 56.12,
-        "source_handle": "UCd9VqpZLaFAtW-7TT5QwKMg"
+        "title": "Something Is Very Wrong Inside Neptune",
+        "views": 6772465,
+        "views_per_hour": 48444.0,
+        "outlier_multiplier": 16.65,
+        "source_handle": "@Kurzgesagt"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
