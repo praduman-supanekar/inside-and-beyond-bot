@@ -1,12 +1,12 @@
 {
   "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-07T16:31:01Z",
+  "updated_utc": "2026-12-08T11:01:04Z",
   "channel": "Inside & Beyond",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 2,
-  "avg_views": 309.0,
+  "latest_views": 12,
+  "avg_views": 311.0,
   "winner_hooks": [],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
@@ -17,16 +17,16 @@
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 13194385,
-        "views_per_hour": 45419.6,
-        "outlier_multiplier": 36.52,
+        "views": 13281076,
+        "views_per_hour": 42980.8,
+        "outlier_multiplier": 31.69,
         "source_handle": "@Veritasium"
       },
       {
         "title": "This AI Company Has No Shame",
-        "views": 6871724,
-        "views_per_hour": 70479.2,
-        "outlier_multiplier": 19.02,
+        "views": 7232764,
+        "views_per_hour": 62351.4,
+        "outlier_multiplier": 17.26,
         "source_handle": "@Kurzgesagt"
       }
     ],
