@@ -1,32 +1,33 @@
 {
   "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-08T11:01:04Z",
+  "updated_utc": "2026-12-09T11:01:17Z",
   "channel": "Inside & Beyond",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
   "latest_verdict": "NORMAL",
-  "latest_views": 12,
-  "avg_views": 311.0,
+  "latest_views": 10,
+  "avg_views": 335.0,
   "winner_hooks": [],
   "avoid_lessons": [
-    "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
   ],
   "radar_opportunity": {
     "niche_label": "Space, Physics & Science Mysteries",
-    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safe). Are Rogue Waves Real?",
+    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.). Are Rogue Waves Real?",
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 13281076,
-        "views_per_hour": 42980.8,
-        "outlier_multiplier": 31.69,
+        "views": 13360703,
+        "views_per_hour": 40122.2,
+        "outlier_multiplier": 31.27,
         "source_handle": "@Veritasium"
       },
       {
         "title": "This AI Company Has No Shame",
-        "views": 7232764,
-        "views_per_hour": 62351.4,
-        "outlier_multiplier": 17.26,
+        "views": 8037868,
+        "views_per_hour": 57413.3,
+        "outlier_multiplier": 18.81,
         "source_handle": "@Kurzgesagt"
       }
     ],
@@ -43,12 +44,11 @@
       "secret",
       "mindblowing"
     ],
-    "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    "single_biggest_fix": "HOOK: Weakest=STAKES (34/100)"
   },
   "repetition_guard": {
-    "status": "CRITICAL",
+    "status": "WARN",
     "banned_titles": [
-      "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
       "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
     ],
     "avoid_patterns": []
