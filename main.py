@@ -13,7 +13,7 @@ from typing import Any
 from src.anti_repetition import load_ceo_directives, sanitize_title, validate_science_candidate
 from src.anti_slop_engine import choose_visual_style, choose_voice_profile, inspect_frames_with_gemini_vision
 from src.generate_art import generate_science_frames
-from src.generate_script import generate_science_short
+from src.generate_script import generate_science_short, strip_robotic_outro
 from src.generate_voice import generate_science_voiceover
 from src.notify_telegram import _post_telegram, send_failure_alert
 from src.render_video import render_science_video
@@ -170,11 +170,11 @@ def run_pipeline(dry_run: bool = False) -> None:
             ending_line=story.get("final_mindblow", ""),
         )
         hook_text = growth.get("upgraded_hook") or story["hook"]
-        closing_cta = growth.get("combined_outro") or story["final_mindblow"]
+        closing_cta = strip_robotic_outro(story.get("final_mindblow", ""))
         pinned_comment = story.get("pinned_comment") or growth.get("pinned_comment", "")
 
         stage = "voiceover"
-        segments = [hook_text] + [s["narration"] for s in scenes] + [closing_cta]
+        segments = [hook_text] + [s["narration"] for s in scenes] + ([closing_cta] if closing_cta else [])
         audio_out = REPO_ROOT / "output" / "narration.mp3"
         voice_meta = generate_science_voiceover(
             segments=segments,
