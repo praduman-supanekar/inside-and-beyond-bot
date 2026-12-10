@@ -68,7 +68,7 @@
     "title": "Submarine Crush: Heat Geysers at 11km Depth 🌊 #Shorts",
     "pillar": "deep_ocean_3d",
     "topic": "deep-sea-heat-geyser-vent",
-    "views": 10,
+    "views": 15,
     "published_at": "2026-12-08T15:16:50.540665+00:00"
   },
   {
@@ -76,7 +76,18 @@
     "title": "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",
     "pillar": "deep_ocean_3d",
     "topic": "jellyfish-11km-survival",
-    "views": 0,
+    "views": 98,
     "published_at": "2026-12-09T15:15:52.877933+00:00"
+  },
+  {
+    "video_id": "RV4w_4a8cSY",
+    "title": "What Happens If You Lose Your Spacesuit for 2 Seconds? 🚀 #Shorts",
+    "pillar": "deep_space_3d",
+    "topic": "vacuum-two-seconds-survival",
+    "visual_style": "nasa_space_cinematic",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-10T15:14:58.639380+00:00"
   }
 ]
