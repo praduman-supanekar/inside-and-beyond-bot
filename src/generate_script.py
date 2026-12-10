@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import random
+import re
 from typing import Any
 
 from src.anti_repetition import HARD_COOLDOWN_TERMS, sanitize_title
@@ -10,6 +11,21 @@ from src.llm_router import call_llm_json
 from src.utils import get_logger
 
 logger = get_logger("science_script")
+
+OUTRO_BAN_RE = re.compile(
+    r"\b(subscribe|yes or no|comment below|comment yes|follow for more|thanks for watching)\b",
+    re.IGNORECASE,
+)
+
+
+def strip_robotic_outro(text: str) -> str:
+    """Strip any robotic 'yes or no / subscribe / comment' outro so the Short ends on a clean seamless loop."""
+    clean = str(text or "").strip()
+    if not clean:
+        return ""
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
+    kept = [s for s in sentences if not OUTRO_BAN_RE.search(s)]
+    return " ".join(kept).strip()
 
 SCIENCE_PILLARS: dict[str, str] = {
     "human_body_3d": (
@@ -49,16 +65,16 @@ MANDATORY 6-SCENE STRUCTURE (105-125 spoken words total, ~40-46 seconds):
 - Scene 1 (LOCK-IN ZONE): Clarify the surprising contrast vs common belief and set up the exact physical chain reaction.
 - Scene 2 & Scene 3 (BODY BLOCK 1 — Dopamine Hit #1): Reveal the first surprising physical/scientific chain reaction with exact numbers.
 - Scene 4 (20-25s REHOOK — Attention Reset): Pivot to a deeper, non-obvious secondary effect using a specific scientific detail (NO generic "even wilder" filler).
-- Scene 5 & Scene 6 (BODY BLOCK 2 — Dopamine Hit #2): Deliver the second non-obvious scientific payoff so viewers feel compelled to subscribe.
-- "final_mindblow" (DIRECT 1-LINE CTA — NO slow closing summary): Ask ONE ultra-short, effortless topic question (YES/NO or 1-word answer) + natural subscribe trigger.
+- Scene 5 & Scene 6 (BODY BLOCK 2 — Dopamine Hit #2): Deliver the second non-obvious scientific payoff with a Content Sandwich mini-hook every 7-10 seconds (e.g. "Unless...", "Except one detail changes everything...").
+- "final_mindblow" (SEAMLESS LOOP PAYOFF — ZERO OUTRO): End with 1 punchy scientific payoff line (10-16 words) that flows naturally back into "hook" so viewers rewatch past 100% APV. NEVER say "subscribe", "yes or no", "comment below", or "follow for more"!
 
 CAPTIONS THAT CONVERT RULE:
-- "description": Do NOT just repeat the video. Add 1 bonus fascinating scientific fact not mentioned in the audio + natural question + 5 hashtags.
+- "description" (High-RPM US STEM Authority): Cite 1 real scientific source/agency/study (e.g. NASA, NOAA, Nature, MIT) + 1 bonus scientific fact NOT spoken in the audio + engaging question + 6 US-relevant hashtags.
 - "pinned_comment": A punchy 1-line debate/question comment to post immediately after upload.
 
 Output STRICT JSON with these exact keys:
 {
-  "title": "Curiosity-gap science title under 56 chars + 1 emoji + #Shorts",
+  "title": "Sharp US curiosity-question science title under 56 chars (e.g. Why Does... / What Happens If...) + 1 emoji + #Shorts",
   "hook": "Four S's 2-second scroll-stopping hook (8-13 words)",
   "scenes": [
     {
@@ -67,7 +83,7 @@ Output STRICT JSON with these exact keys:
       "image_prompt": "Specific scientific visual subject matching this exact beat (strictly NO text, NO labels, NO gore)"
     }
   ],
-  "final_mindblow": "Short YES/NO or 1-word topic question + natural subscribe CTA (14-20 words)",
+  "final_mindblow": "Punchy seamless-loop closing line (10-16 words, ZERO subscribe/yes-or-no/comment CTA)",
   "description": "Bonus science fact + engaging question + 5 relevant hashtags",
   "pinned_comment": "Short engaging 1-line comment with 1 emoji to spark replies",
   "tags": ["science", "what if", "3d animation", "space", "human body", "physics", "shorts"],
@@ -164,7 +180,7 @@ def generate_science_short(
         f"Pillar: {pillar} — {SCIENCE_PILLARS[pillar]}\n"
         f"Already used topics (DO NOT repeat): {recent}\n"
         + "\n".join(extra_blocks)
-        + "\nApply the Four S's Hook -> Lock-In Zone -> Body Block 1 -> 20s Specific Mechanism Rehook -> Body Block 2 -> Direct CTA."
+        + "\nApply the 3-Second Hook -> Lock-In -> Content Sandwich Mini-Hooks every 7-10s -> Body Block 2 -> Seamless Loop Payoff (NO subscribe or yes/no outro)."
     )
     data = call_llm_json(SYSTEM_PROMPT, user_prompt, temperature=0.80, max_tokens=2600, tag="science_script")
     scenes = data.get("scenes") or []
@@ -173,5 +189,6 @@ def generate_science_short(
     data["scenes"] = scenes[:6]
     data["pillar"] = pillar
     data["title"] = sanitize_title(str(data.get("title", "")))
+    data["final_mindblow"] = strip_robotic_outro(str(data.get("final_mindblow", "")))
     logger.info("Generated v3 anti-slop science short [%s]: %s", pillar, data["title"])
     return data
