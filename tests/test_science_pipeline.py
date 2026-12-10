@@ -139,5 +139,17 @@ class TestScienceFactory(unittest.TestCase):
             self.assertEqual(res["status"], "skipped")
 
 
+    def test_v31_seamless_loop_strips_yes_or_no_subscribe_outro(self):
+        from src.generate_script import strip_robotic_outro
+        dirty = "And that invisible pressure wave is why the ocean never truly sleeps. Would you try this for $10 million? Comment YES or NO! Subscribe for tomorrow's 3D science breakdown."
+        cleaned = strip_robotic_outro(dirty)
+        self.assertIn("ocean never truly sleeps", cleaned)
+        self.assertNotIn("subscribe", cleaned.lower())
+        self.assertNotIn("yes or no", cleaned.lower())
+
+        main_src = Path("main.py").read_text(encoding="utf-8")
+        self.assertNotIn('growth.get("combined_outro")', main_src)
+
+
 if __name__ == "__main__":
     unittest.main()
