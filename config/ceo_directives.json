@@ -1,61 +1,50 @@
 {
-  "schema_version": "6.0.1-repetition-guard",
-  "updated_utc": "2026-12-09T11:01:17Z",
+  "schema_version": "6.1.0-antislop-bridge",
+  "updated_utc": "2026-12-10T11:01:07Z",
   "channel": "Inside & Beyond",
-  "confidence": 0.5,
-  "confidence_reason": "very small sample (<3 videos)",
-  "latest_verdict": "NORMAL",
-  "latest_views": 10,
-  "avg_views": 335.0,
-  "winner_hooks": [],
+  "confidence": 0.9,
+  "confidence_reason": "11 videos baseline",
+  "latest_verdict": "HIT (2x+)",
+  "slop_risk": "MEDIUM",
+  "latest_views": 93,
+  "avg_views": 37.5,
+  "banned_topics": [
+    "deep"
+  ],
+  "winner_hooks": [
+    "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts"
+  ],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
-    "AUTO-BAN REPEATED TITLES: Do NOT reuse TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+    "AUTO-BAN REPEATED TITLES: Do NOT reuse TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
+    "CEO Watchdog: Stop repeating overused terms (deep) seen in >=3 of last 10 uploads."
   ],
+  "radar_hint": "Are Rogue Waves Real?",
   "radar_opportunity": {
     "niche_label": "Space, Physics & Science Mysteries",
-    "recommended_angle": "STRICT DO-NOT-REPEAT BAN (TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.). Are Rogue Waves Real?",
+    "recommended_angle": "Are Rogue Waves Real?",
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 13360703,
-        "views_per_hour": 40122.2,
-        "outlier_multiplier": 31.27,
+        "views": 13445599,
+        "views_per_hour": 37662.7,
+        "outlier_multiplier": 34.33,
         "source_handle": "@Veritasium"
       },
       {
         "title": "This AI Company Has No Shame",
-        "views": 8037868,
-        "views_per_hour": 57413.3,
-        "outlier_multiplier": 18.81,
+        "views": 8773231,
+        "views_per_hour": 53495.3,
+        "outlier_multiplier": 22.4,
         "source_handle": "@Kurzgesagt"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
   },
-  "packaging_rules": {
-    "mobile_title_max_chars": 42,
-    "banned_vague_words": [
-      "amazing",
-      "incredible",
-      "insane",
-      "crazy",
-      "ultimate",
-      "secret",
-      "mindblowing"
-    ],
-    "single_biggest_fix": "HOOK: Weakest=STAKES (34/100)"
-  },
-  "repetition_guard": {
-    "status": "WARN",
-    "banned_titles": [
-      "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
-    ],
-    "avoid_patterns": []
-  },
   "phase2_rules": [
     "Open with 0-2.5s Four-S curiosity hook",
     "Trigger visual punch-in at 3.0s and rehook at 20s",
-    "End with seamless loop or polarizing 1-line CTA"
+    "End with seamless loop or polarizing 1-line CTA",
+    "Rotate pillar, visual style, and voice every upload — zero consecutive repeats"
   ]
 }
