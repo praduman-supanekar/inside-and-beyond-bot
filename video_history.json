@@ -44,7 +44,7 @@
     "title": "Impossible 2‑km Wave in the Deep 🌊 #Shorts",
     "pillar": "deep_ocean_3d",
     "topic": "impossible-deep-sea-wave",
-    "views": 20,
+    "views": 21,
     "published_at": "2026-12-05T15:13:19.024153+00:00"
   },
   {
@@ -76,7 +76,7 @@
     "title": "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",
     "pillar": "deep_ocean_3d",
     "topic": "jellyfish-11km-survival",
-    "views": 98,
+    "views": 100,
     "published_at": "2026-12-09T15:15:52.877933+00:00"
   },
   {
@@ -87,7 +87,18 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 30,
     "published_at": "2026-12-10T15:14:58.639380+00:00"
+  },
+  {
+    "video_id": "oWSgz6YKIR0",
+    "title": "What Happens If Earth Stops for 1 Second? 🌍 #Shorts",
+    "pillar": "extreme_physics_3d",
+    "topic": "earth-stops-1-second",
+    "visual_style": "architectural_cutaway_3d",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-11T15:15:25.447877+00:00"
   }
 ]
