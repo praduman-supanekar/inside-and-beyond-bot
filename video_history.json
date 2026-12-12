@@ -87,7 +87,7 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 30,
+    "views": 35,
     "published_at": "2026-12-10T15:14:58.639380+00:00"
   },
   {
@@ -98,7 +98,18 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 17,
     "published_at": "2026-12-11T15:15:25.447877+00:00"
+  },
+  {
+    "video_id": "Occfl9dEODI",
+    "title": "What If You Touched a Neutron Star for a Second? 🌟 #Shorts",
+    "pillar": "deep_space_3d",
+    "topic": "touch-neutron-star-microsecond",
+    "visual_style": "macro_electron_microscope",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-12T15:14:54.256171+00:00"
   }
 ]
