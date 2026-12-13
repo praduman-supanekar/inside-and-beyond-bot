@@ -76,7 +76,7 @@
     "title": "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",
     "pillar": "deep_ocean_3d",
     "topic": "jellyfish-11km-survival",
-    "views": 100,
+    "views": 101,
     "published_at": "2026-12-09T15:15:52.877933+00:00"
   },
   {
@@ -98,7 +98,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 17,
+    "views": 18,
     "published_at": "2026-12-11T15:15:25.447877+00:00"
   },
   {
@@ -109,7 +109,18 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 139,
     "published_at": "2026-12-12T15:14:54.256171+00:00"
+  },
+  {
+    "video_id": "0RtpSjwW11k",
+    "title": "Why Does Water Flow Downward Under Ice? 🌊 #Shorts",
+    "pillar": "deep_ocean_3d",
+    "topic": "underwater-waterfall-ice-shelf",
+    "visual_style": "nasa_space_cinematic",
+    "voice_profile": "guy_documentary",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-13T15:15:07.544479+00:00"
   }
 ]
