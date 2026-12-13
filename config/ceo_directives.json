@@ -1,18 +1,19 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-12T11:00:58Z",
+  "updated_utc": "2026-12-13T11:00:58Z",
   "channel": "Inside & Beyond",
   "confidence": 0.9,
-  "confidence_reason": "13 videos baseline",
-  "latest_verdict": "NORMAL",
+  "confidence_reason": "14 videos baseline",
+  "latest_verdict": "HIT (2x+)",
   "slop_risk": "MEDIUM",
-  "latest_views": 17,
-  "avg_views": 37.8,
+  "latest_views": 130,
+  "avg_views": 43.9,
   "banned_topics": [
     "deep"
   ],
   "winner_hooks": [
-    "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts"
+    "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",
+    "What If You Touched a Neutron Star for a Second?"
   ],
   "avoid_lessons": [
     "AUTO-BAN REPEATED TITLES: Do NOT reuse Are You Ready For The Reality Check? | Conscious Hindi Rap.; TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
@@ -26,16 +27,16 @@
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 13670038,
-        "views_per_hour": 33753.2,
-        "outlier_multiplier": 32.75,
+        "views": 13877896,
+        "views_per_hour": 32349.4,
+        "outlier_multiplier": 31.64,
         "source_handle": "@Veritasium"
       },
       {
         "title": "This AI Company Has No Shame",
-        "views": 9519371,
-        "views_per_hour": 44902.7,
-        "outlier_multiplier": 22.81,
+        "views": 9842693,
+        "views_per_hour": 41706.3,
+        "outlier_multiplier": 22.44,
         "source_handle": "@Kurzgesagt"
       }
     ],
