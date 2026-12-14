@@ -109,7 +109,7 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 139,
+    "views": 143,
     "published_at": "2026-12-12T15:14:54.256171+00:00"
   },
   {
@@ -120,7 +120,18 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 53,
     "published_at": "2026-12-13T15:15:07.544479+00:00"
+  },
+  {
+    "video_id": "b5X1zUDsjgo",
+    "title": "What If a Tungsten Rod Hit Earth at Orbital Speed? 🚀 #Shorts",
+    "pillar": "extreme_physics_3d",
+    "topic": "tungsten-rod-orbital-impact",
+    "visual_style": "architectural_cutaway_3d",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-14T15:14:12.613194+00:00"
   }
 ]
