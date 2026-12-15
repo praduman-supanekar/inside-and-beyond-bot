@@ -109,7 +109,7 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 143,
+    "views": 144,
     "published_at": "2026-12-12T15:14:54.256171+00:00"
   },
   {
@@ -120,7 +120,7 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 53,
+    "views": 54,
     "published_at": "2026-12-13T15:15:07.544479+00:00"
   },
   {
@@ -131,7 +131,18 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 30,
     "published_at": "2026-12-14T15:14:12.613194+00:00"
+  },
+  {
+    "video_id": "z2UhCGS1ZUM",
+    "title": "Why Do Your Eyes Twitch When You’re Tired? 👀 #Shorts",
+    "pillar": "human_body_3d",
+    "topic": "why-eyes-twitch-tired",
+    "visual_style": "xray_anatomical_lab",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-15T15:14:22.320851+00:00"
   }
 ]
