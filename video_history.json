@@ -131,7 +131,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 30,
+    "views": 31,
     "published_at": "2026-12-14T15:14:12.613194+00:00"
   },
   {
@@ -164,7 +164,18 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 33,
     "published_at": "2026-12-17T15:14:04.983793+00:00"
+  },
+  {
+    "video_id": "6mjMNeM3GXo",
+    "title": "What Happens If You Dive Into Jupiter’s Metallic Core? 🌌 #Shorts",
+    "pillar": "deep_space_3d",
+    "topic": "jupiter-metallic-core-dive",
+    "visual_style": "xray_anatomical_lab",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-18T15:32:31.176357+00:00"
   }
 ]
