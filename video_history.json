@@ -164,7 +164,7 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 33,
+    "views": 36,
     "published_at": "2026-12-17T15:14:04.983793+00:00"
   },
   {
@@ -175,7 +175,18 @@
     "visual_style": "xray_anatomical_lab",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 18,
     "published_at": "2026-12-18T15:32:31.176357+00:00"
+  },
+  {
+    "video_id": "9bUQHXbYno4",
+    "title": "Why Do Brine Pools Float Like Ice? 🧂 #Shorts",
+    "pillar": "deep_ocean_3d",
+    "topic": "floating-brine-pool-mystery",
+    "visual_style": "nasa_space_cinematic",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-19T15:15:27.266738+00:00"
   }
 ]
