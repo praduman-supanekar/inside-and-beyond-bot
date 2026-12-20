@@ -175,7 +175,7 @@
     "visual_style": "xray_anatomical_lab",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 18,
+    "views": 19,
     "published_at": "2026-12-18T15:32:31.176357+00:00"
   },
   {
@@ -186,7 +186,18 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 48,
     "published_at": "2026-12-19T15:15:27.266738+00:00"
+  },
+  {
+    "video_id": "ys9FW_egi3M",
+    "title": "What Happens If You Hold Your Breath for 90 Seconds? 🫁 #Shorts",
+    "pillar": "human_body_3d",
+    "topic": "breath-hold-90-sec",
+    "visual_style": "architectural_cutaway_3d",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-20T15:13:50.400235+00:00"
   }
 ]
