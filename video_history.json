@@ -197,7 +197,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 91,
+    "views": 90,
     "published_at": "2026-12-20T15:13:50.400235+00:00"
   },
   {
@@ -219,7 +219,7 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 62,
+    "views": 65,
     "published_at": "2026-12-22T15:30:39.117249+00:00"
   },
   {
@@ -232,5 +232,16 @@
     "vision_slop_risk": "unknown",
     "views": 0,
     "published_at": "2026-12-23T15:14:54.291019+00:00"
+  },
+  {
+    "video_id": "hjqxYZ7ZHMI",
+    "title": "What Happens If You Walk Through Lava Rain? 🌋 #Shorts",
+    "pillar": "deep_space_3d",
+    "topic": "lava-rain-walk",
+    "visual_style": "xray_anatomical_lab",
+    "voice_profile": "guy_documentary",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-24T15:13:45.548624+00:00"
   }
 ]
