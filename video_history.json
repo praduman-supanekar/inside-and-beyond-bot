@@ -197,7 +197,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 90,
+    "views": 92,
     "published_at": "2026-12-20T15:13:50.400235+00:00"
   },
   {
@@ -241,7 +241,18 @@
     "visual_style": "xray_anatomical_lab",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 10,
     "published_at": "2026-12-24T15:13:45.548624+00:00"
+  },
+  {
+    "video_id": "cEeFMTTecuQ",
+    "title": "What Happens Inside Bone After a Break? 🦴 #Shorts",
+    "pillar": "human_body_3d",
+    "topic": "bone-healing-timelapse",
+    "visual_style": "nasa_space_cinematic",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-25T15:13:37.271110+00:00"
   }
 ]
