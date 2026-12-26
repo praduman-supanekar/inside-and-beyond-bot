@@ -241,7 +241,7 @@
     "visual_style": "xray_anatomical_lab",
     "voice_profile": "guy_documentary",
     "vision_slop_risk": "unknown",
-    "views": 10,
+    "views": 13,
     "published_at": "2026-12-24T15:13:45.548624+00:00"
   },
   {
@@ -252,7 +252,18 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 49,
     "published_at": "2026-12-25T15:13:37.271110+00:00"
+  },
+  {
+    "video_id": "JhJkJetVZxE",
+    "title": "Why Do Brine Pools Flow Like Rivers? 🌊 #Shorts",
+    "pillar": "deep_ocean_3d",
+    "topic": "brine-pool-uphill-flow",
+    "visual_style": "macro_electron_microscope",
+    "voice_profile": "eric_crisp",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-26T15:14:09.415192+00:00"
   }
 ]
