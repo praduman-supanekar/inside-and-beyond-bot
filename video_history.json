@@ -197,7 +197,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 92,
+    "views": 96,
     "published_at": "2026-12-20T15:13:50.400235+00:00"
   },
   {
@@ -252,7 +252,7 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 49,
+    "views": 50,
     "published_at": "2026-12-25T15:13:37.271110+00:00"
   },
   {
@@ -263,7 +263,18 @@
     "visual_style": "macro_electron_microscope",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 7,
     "published_at": "2026-12-26T15:14:09.415192+00:00"
+  },
+  {
+    "video_id": "w8Cs29MtBX4",
+    "title": "What Happens If Earth’s Core Cools 1°C? 🌍 #Shorts",
+    "pillar": "extreme_physics_3d",
+    "topic": "earth-core-cool-1c",
+    "visual_style": "architectural_cutaway_3d",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-27T15:14:26.171293+00:00"
   }
 ]
