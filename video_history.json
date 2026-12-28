@@ -197,7 +197,7 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 96,
+    "views": 97,
     "published_at": "2026-12-20T15:13:50.400235+00:00"
   },
   {
@@ -252,7 +252,7 @@
     "visual_style": "nasa_space_cinematic",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 50,
+    "views": 51,
     "published_at": "2026-12-25T15:13:37.271110+00:00"
   },
   {
@@ -274,7 +274,18 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "steffan_curious",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 5,
     "published_at": "2026-12-27T15:14:26.171293+00:00"
+  },
+  {
+    "video_id": "30B11e0kBFc",
+    "title": "What Happens When Stomach Acid Eats Steel? 🦷 #Shorts",
+    "pillar": "human_body_3d",
+    "topic": "stomach-acid-steel-corrosion",
+    "visual_style": "nasa_space_cinematic",
+    "voice_profile": "guy_documentary",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-28T15:14:05.894238+00:00"
   }
 ]
