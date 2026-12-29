@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-28T11:01:35Z",
+  "updated_utc": "2026-12-29T11:01:32Z",
   "channel": "Inside & Beyond",
   "confidence": 0.9,
-  "confidence_reason": "29 videos baseline",
+  "confidence_reason": "30 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "MEDIUM",
-  "latest_views": 5,
-  "avg_views": 41.4,
+  "latest_views": 13,
+  "avg_views": 40.5,
   "banned_topics": [
     "deep"
   ],
@@ -27,16 +27,16 @@
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 16524857,
-        "views_per_hour": 20944.1,
-        "outlier_multiplier": 34.73,
+        "views": 16617179,
+        "views_per_hour": 20439.3,
+        "outlier_multiplier": 34.83,
         "source_handle": "@Veritasium"
       },
       {
         "title": "This AI Company Has No Shame",
-        "views": 12863002,
-        "views_per_hour": 21582.2,
-        "outlier_multiplier": 27.03,
+        "views": 13009750,
+        "views_per_hour": 20983.5,
+        "outlier_multiplier": 27.27,
         "source_handle": "@Kurzgesagt"
       }
     ],
