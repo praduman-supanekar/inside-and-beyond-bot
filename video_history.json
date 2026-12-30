@@ -296,7 +296,18 @@
     "visual_style": "xray_anatomical_lab",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 28,
     "published_at": "2026-12-29T15:29:47.526327+00:00"
+  },
+  {
+    "video_id": "eEzZvk0WarQ",
+    "title": "What Happens After 48 Hours Without Sleep? 🧠 #Shorts",
+    "pillar": "human_body_3d",
+    "topic": "48h-sleep-deprivation-effect",
+    "visual_style": "macro_electron_microscope",
+    "voice_profile": "steffan_curious",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2026-12-30T15:15:12.199635+00:00"
   }
 ]
