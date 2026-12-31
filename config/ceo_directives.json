@@ -1,13 +1,13 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-30T11:01:26Z",
+  "updated_utc": "2026-12-31T11:01:27Z",
   "channel": "Inside & Beyond",
   "confidence": 0.9,
-  "confidence_reason": "31 videos baseline",
+  "confidence_reason": "32 videos baseline",
   "latest_verdict": "NORMAL",
   "slop_risk": "LOW",
-  "latest_views": 25,
-  "avg_views": 39.9,
+  "latest_views": 4,
+  "avg_views": 39.0,
   "banned_topics": [
     "deep"
   ],
@@ -27,17 +27,17 @@
     "top_outliers": [
       {
         "title": "Are Rogue Waves Real?",
-        "views": 16700561,
-        "views_per_hour": 19952.9,
-        "outlier_multiplier": 68.24,
+        "views": 16765267,
+        "views_per_hour": 19471.9,
+        "outlier_multiplier": 34.92,
         "source_handle": "@Veritasium"
       },
       {
-        "title": "The Future of Encryption and Quantum Security",
-        "views": 13143415,
-        "views_per_hour": 47655.6,
-        "outlier_multiplier": 53.7,
-        "source_handle": "UC2UPStk47kvhBn8P7Q5BaAg"
+        "title": "This AI Company Has No Shame",
+        "views": 13199889,
+        "views_per_hour": 19760.3,
+        "outlier_multiplier": 27.5,
+        "source_handle": "@Kurzgesagt"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
