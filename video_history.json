@@ -318,7 +318,18 @@
     "visual_style": "architectural_cutaway_3d",
     "voice_profile": "eric_crisp",
     "vision_slop_risk": "unknown",
-    "views": 0,
+    "views": 2,
     "published_at": "2026-12-31T15:26:50.491818+00:00"
+  },
+  {
+    "video_id": "9Yc4OgLojQE",
+    "title": "Why Does Sound Vanish Underwater? 🌊 #Shorts",
+    "pillar": "deep_ocean_3d",
+    "topic": "underwater-sound-shadow",
+    "visual_style": "xray_anatomical_lab",
+    "voice_profile": "guy_documentary",
+    "vision_slop_risk": "unknown",
+    "views": 0,
+    "published_at": "2027-01-01T15:22:57.554872+00:00"
   }
 ]
